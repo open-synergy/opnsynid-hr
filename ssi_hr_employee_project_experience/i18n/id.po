@@ -1,0 +1,89 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ssi_hr_employee_project_experience
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 14.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Language: id\n"
+
+#. module: ssi_hr_employee_project_experience
+#: model:ir.model.fields,field_description:ssi_hr_employee_project_experience.field_hr_employee_project_experience__assignment_id
+msgid "Assignment"
+msgstr "Penugasan"
+
+#. module: ssi_hr_employee_project_experience
+#: model:ir.model.fields,field_description:ssi_hr_employee_project_experience.field_hr_employee_project_experience__date_end
+msgid "Date End"
+msgstr "Tanggal Selesai"
+
+#. module: ssi_hr_employee_project_experience
+#: model:ir.model.fields,field_description:ssi_hr_employee_project_experience.field_hr_employee_project_experience__date_start
+msgid "Date Start"
+msgstr "Tanggal Mulai"
+
+#. module: ssi_hr_employee_project_experience
+#: model:ir.model.fields,field_description:ssi_hr_employee_project_experience.field_hr_employee__project_experience_ids
+msgid "Detail Summary"
+msgstr "Ringkasan Detail"
+
+#. module: ssi_hr_employee_project_experience
+#: model:ir.model.fields,field_description:ssi_hr_employee_project_experience.field_hr_employee__display_name
+#: model:ir.model.fields,field_description:ssi_hr_employee_project_experience.field_hr_employee_project_experience__display_name
+msgid "Display Name"
+msgstr "Nama Tampilan"
+
+#. module: ssi_hr_employee_project_experience
+#: model:ir.model,name:ssi_hr_employee_project_experience.model_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee_project_experience.field_hr_employee_project_experience__employee_id
+msgid "Employee"
+msgstr "Karyawan"
+
+#. module: ssi_hr_employee_project_experience
+#: model:ir.model,name:ssi_hr_employee_project_experience.model_hr_employee_project_experience
+msgid "Employee Project Experience"
+msgstr "Pengalaman Proyek Karyawan"
+
+#. module: ssi_hr_employee_project_experience
+#: model:ir.model.fields,field_description:ssi_hr_employee_project_experience.field_hr_employee__id
+#: model:ir.model.fields,field_description:ssi_hr_employee_project_experience.field_hr_employee_project_experience__id
+msgid "ID"
+msgstr "ID"
+
+#. module: ssi_hr_employee_project_experience
+#: model:ir.model.fields,field_description:ssi_hr_employee_project_experience.field_hr_employee____last_update
+#: model:ir.model.fields,field_description:ssi_hr_employee_project_experience.field_hr_employee_project_experience____last_update
+msgid "Last Modified on"
+msgstr "Terakhir Diubah pada"
+
+#. module: ssi_hr_employee_project_experience
+#: model:ir.model.fields,field_description:ssi_hr_employee_project_experience.field_hr_employee_project_experience__partner_id
+msgid "Partner"
+msgstr "Mitra"
+
+#. module: ssi_hr_employee_project_experience
+#: model:ir.model.fields,field_description:ssi_hr_employee_project_experience.field_hr_employee_project_experience__project_id
+msgid "Project"
+msgstr "Proyek"
+
+#. module: ssi_hr_employee_project_experience
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee_project_experience.hr_employee_view_form
+msgid "Project Experience"
+msgstr "Pengalaman Proyek"
+
+#. module: ssi_hr_employee_project_experience
+#: model:ir.model.fields,field_description:ssi_hr_employee_project_experience.field_hr_employee_project_experience__role_id
+msgid "Role"
+msgstr "Peran"
+
+#. module: ssi_hr_employee_project_experience
+#: model:ir.model.fields,field_description:ssi_hr_employee_project_experience.field_hr_employee_project_experience__type_id
+msgid "Type"
+msgstr "Tipe"
