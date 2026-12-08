@@ -1,0 +1,206 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ssi_hr_employee_personal_from_work_address
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 14.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Language: id\n"
+
+#. module: ssi_hr_employee_personal_from_work_address
+#: code:addons/ssi_hr_employee_personal_from_work_address/wizards/add_employee_child.py:0
+#, python-format
+msgid ""
+"\n"
+"Context: Add employee child\n"
+"Database ID: %s\n"
+"Problem: Employee has no home address\n"
+"Solution: Fill the Home Address of the employee, then add the child again\n"
+msgstr ""
+"\n"
+"Konteks: Menambah anak karyawan\n"
+"ID Basis Data: %s\n"
+"Masalah: Karyawan tidak memiliki alamat rumah\n"
+"Solusi: Isi Alamat Rumah karyawan, lalu tambahkan anak kembali\n"
+
+#. module: ssi_hr_employee_personal_from_work_address
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee_personal_from_work_address.add_employee_child_view_form
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee_personal_from_work_address.hr_employee_view_form
+msgid "Add Child"
+msgstr "Tambah Anak"
+
+#. module: ssi_hr_employee_personal_from_work_address
+#: model:ir.model,name:ssi_hr_employee_personal_from_work_address.model_add_employee_child
+msgid "Add Employee Child"
+msgstr "Tambah Anak Karyawan"
+
+#. module: ssi_hr_employee_personal_from_work_address
+#: model:ir.model.fields,help:ssi_hr_employee_personal_from_work_address.field_add_employee_child__birthdate_date
+msgid "Birth date of the child."
+msgstr "Tanggal lahir anak."
+
+#. module: ssi_hr_employee_personal_from_work_address
+#: model:ir.model.fields,field_description:ssi_hr_employee_personal_from_work_address.field_hr_employee__birth_state_id
+msgid "Birth state"
+msgstr "Provinsi Kelahiran"
+
+#. module: ssi_hr_employee_personal_from_work_address
+#: model:ir.model.fields,field_description:ssi_hr_employee_personal_from_work_address.field_add_employee_child__birthdate_date
+msgid "Birthdate"
+msgstr "Tanggal Lahir"
+
+#. module: ssi_hr_employee_personal_from_work_address
+#: model:ir.model.fields,field_description:ssi_hr_employee_personal_from_work_address.field_hr_employee__blood_type
+msgid "Blood Type (ABO)"
+msgstr "Golongan Darah (ABO)"
+
+#. module: ssi_hr_employee_personal_from_work_address
+#: model:ir.model.fields,field_description:ssi_hr_employee_personal_from_work_address.field_hr_employee__blood_type_rhesus
+msgid "Blood Type (Rh)"
+msgstr "Golongan Darah (Rh)"
+
+#. module: ssi_hr_employee_personal_from_work_address
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee_personal_from_work_address.add_employee_child_view_form
+msgid "Cancel"
+msgstr "Batal"
+
+#. module: ssi_hr_employee_personal_from_work_address
+#: model:ir.model.fields,field_description:ssi_hr_employee_personal_from_work_address.field_hr_employee__children_ids
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee_personal_from_work_address.hr_employee_view_form
+msgid "Children"
+msgstr "Anak"
+
+#. module: ssi_hr_employee_personal_from_work_address
+#: model:ir.model.fields,help:ssi_hr_employee_personal_from_work_address.field_hr_employee__children_ids
+msgid ""
+"Children of this employee, taken from the children of the home address "
+"contact."
+msgstr "Anak dari karyawan ini, diambil dari anak kontak alamat rumah."
+
+#. module: ssi_hr_employee_personal_from_work_address
+#: model:ir.model.fields,help:ssi_hr_employee_personal_from_work_address.field_add_employee_child__birth_city
+msgid "City where the child was born."
+msgstr "Kota tempat anak dilahirkan."
+
+#. module: ssi_hr_employee_personal_from_work_address
+#: model:ir.model.fields,field_description:ssi_hr_employee_personal_from_work_address.field_hr_employee__country_of_birth
+msgid "Country of Birth"
+msgstr "Negara Kelahiran"
+
+#. module: ssi_hr_employee_personal_from_work_address
+#: model:ir.model.fields,field_description:ssi_hr_employee_personal_from_work_address.field_add_employee_child__create_uid
+msgid "Created by"
+msgstr "Dibuat oleh"
+
+#. module: ssi_hr_employee_personal_from_work_address
+#: model:ir.model.fields,field_description:ssi_hr_employee_personal_from_work_address.field_add_employee_child__create_date
+msgid "Created on"
+msgstr "Dibuat pada"
+
+#. module: ssi_hr_employee_personal_from_work_address
+#: model:ir.model.fields,field_description:ssi_hr_employee_personal_from_work_address.field_hr_employee__birthday
+msgid "Date of Birth"
+msgstr "Tanggal Lahir"
+
+#. module: ssi_hr_employee_personal_from_work_address
+#: model:ir.model.fields,field_description:ssi_hr_employee_personal_from_work_address.field_add_employee_child__display_name
+#: model:ir.model.fields,field_description:ssi_hr_employee_personal_from_work_address.field_hr_employee__display_name
+msgid "Display Name"
+msgstr "Nama Tampilan"
+
+#. module: ssi_hr_employee_personal_from_work_address
+#: model:ir.model,name:ssi_hr_employee_personal_from_work_address.model_hr_employee
+#: model:ir.model.fields,field_description:ssi_hr_employee_personal_from_work_address.field_add_employee_child__employee_id
+msgid "Employee"
+msgstr "Karyawan"
+
+#. module: ssi_hr_employee_personal_from_work_address
+#: model:ir.model.fields,help:ssi_hr_employee_personal_from_work_address.field_add_employee_child__employee_id
+msgid "Employee whose home address partner receives the child."
+msgstr "Karyawan yang mitra alamat rumahnya menerima anak tersebut."
+
+#. module: ssi_hr_employee_personal_from_work_address
+#: model:ir.model.fields,field_description:ssi_hr_employee_personal_from_work_address.field_hr_employee__ethnicity_id
+msgid "Ethnicity"
+msgstr "Suku"
+
+#. module: ssi_hr_employee_personal_from_work_address
+#: model:ir.model.fields,help:ssi_hr_employee_personal_from_work_address.field_add_employee_child__name
+msgid "Full name of the child."
+msgstr "Nama lengkap anak."
+
+#. module: ssi_hr_employee_personal_from_work_address
+#: model:ir.model.fields,field_description:ssi_hr_employee_personal_from_work_address.field_add_employee_child__gender
+#: model:ir.model.fields,field_description:ssi_hr_employee_personal_from_work_address.field_hr_employee__gender
+msgid "Gender"
+msgstr "Jenis Kelamin"
+
+#. module: ssi_hr_employee_personal_from_work_address
+#: model:ir.model.fields,help:ssi_hr_employee_personal_from_work_address.field_add_employee_child__gender
+msgid "Gender of the child."
+msgstr "Jenis kelamin anak."
+
+#. module: ssi_hr_employee_personal_from_work_address
+#: model:ir.model.fields,field_description:ssi_hr_employee_personal_from_work_address.field_add_employee_child__id
+#: model:ir.model.fields,field_description:ssi_hr_employee_personal_from_work_address.field_hr_employee__id
+msgid "ID"
+msgstr "ID"
+
+#. module: ssi_hr_employee_personal_from_work_address
+#: model:ir.model.fields,field_description:ssi_hr_employee_personal_from_work_address.field_add_employee_child____last_update
+#: model:ir.model.fields,field_description:ssi_hr_employee_personal_from_work_address.field_hr_employee____last_update
+msgid "Last Modified on"
+msgstr "Terakhir Diubah pada"
+
+#. module: ssi_hr_employee_personal_from_work_address
+#: model:ir.model.fields,field_description:ssi_hr_employee_personal_from_work_address.field_add_employee_child__write_uid
+msgid "Last Updated by"
+msgstr "Terakhir Diperbarui oleh"
+
+#. module: ssi_hr_employee_personal_from_work_address
+#: model:ir.model.fields,field_description:ssi_hr_employee_personal_from_work_address.field_add_employee_child__write_date
+msgid "Last Updated on"
+msgstr "Terakhir Diperbarui pada"
+
+#. module: ssi_hr_employee_personal_from_work_address
+#: model:ir.model.fields,field_description:ssi_hr_employee_personal_from_work_address.field_hr_employee__marital
+msgid "Marital Status"
+msgstr "Status Pernikahan"
+
+#. module: ssi_hr_employee_personal_from_work_address
+#: model:ir.model.fields,field_description:ssi_hr_employee_personal_from_work_address.field_add_employee_child__name
+msgid "Name"
+msgstr "Nama"
+
+#. module: ssi_hr_employee_personal_from_work_address
+#: model:ir.model.fields,field_description:ssi_hr_employee_personal_from_work_address.field_hr_employee__country_id
+msgid "Nationality (Country)"
+msgstr "Kewarganegaraan (Negara)"
+
+#. module: ssi_hr_employee_personal_from_work_address
+#: model:ir.model.fields,field_description:ssi_hr_employee_personal_from_work_address.field_add_employee_child__birth_city
+#: model:ir.model.fields,field_description:ssi_hr_employee_personal_from_work_address.field_hr_employee__place_of_birth
+msgid "Place of Birth"
+msgstr "Tempat Lahir"
+
+#. module: ssi_hr_employee_personal_from_work_address
+#: model:ir.model.fields,field_description:ssi_hr_employee_personal_from_work_address.field_hr_employee__religion_id
+msgid "Religion"
+msgstr "Agama"
+
+#. module: ssi_hr_employee_personal_from_work_address
+#: model:ir.model.fields,field_description:ssi_hr_employee_personal_from_work_address.field_hr_employee__spouse_birthdate
+msgid "Spouse Birthdate"
+msgstr "Tanggal Lahir Pasangan"
+
+#. module: ssi_hr_employee_personal_from_work_address
+#: model:ir.model.fields,field_description:ssi_hr_employee_personal_from_work_address.field_hr_employee__spouse_complete_name
+msgid "Spouse Complete Name"
+msgstr "Nama Lengkap Pasangan"
