@@ -1,0 +1,401 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ssi_hr
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 14.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Language: id\n"
+
+#. module: ssi_hr
+#: model_terms:ir.ui.view,arch_db:ssi_hr.hr_settings_view_form
+msgid ""
+"<span class=\"searchIcon\"><i class=\"fa fa-search\" role=\"img\" aria-"
+"label=\"Search\" title=\"Search\"/></span>"
+msgstr ""
+"<span class=\"searchIcon\"><i class=\"fa fa-search\" role=\"img\" aria-"
+"label=\"Cari\" title=\"Cari\"/></span>"
+
+#. module: ssi_hr
+#: model:ir.model.fields,field_description:ssi_hr.field_res_config_settings__module_ssi_timesheet_attendance
+msgid "Attendance"
+msgstr "Absensi"
+
+#. module: ssi_hr
+#: model:ir.model.fields,help:ssi_hr.field_hr_employee__initials
+msgid "Automatically generated from name, unless manually overridden."
+msgstr "Dibuat otomatis dari nama, kecuali diubah secara manual."
+
+#. module: ssi_hr
+#: model:ir.model.fields,field_description:ssi_hr.field_res_config_settings__module_ssi_hr_award
+msgid "Award"
+msgstr "Pemberian"
+
+#. module: ssi_hr
+#: model:ir.ui.menu,name:ssi_hr.menu_career_configuration
+msgid "Career"
+msgstr "Karier"
+
+#. module: ssi_hr
+#: model:ir.ui.menu,name:ssi_hr.hr_career_management_menu
+msgid "Career Management"
+msgstr "Manajemen Karier"
+
+#. module: ssi_hr
+#: model:ir.model.fields,field_description:ssi_hr.field_res_config_settings__module_ssi_hr_cash_advance
+msgid "Cash Advance"
+msgstr "Uang Muka"
+
+#. module: ssi_hr
+#: model:ir.model,name:ssi_hr.model_res_company
+msgid "Companies"
+msgstr "Perusahaan"
+
+#. module: ssi_hr
+#: model:ir.model.fields,field_description:ssi_hr.field_res_config_settings__company_id
+msgid "Company"
+msgstr "Perusahaan"
+
+#. module: ssi_hr
+#: model:ir.model,name:ssi_hr.model_res_config_settings
+msgid "Config Settings"
+msgstr "Pengaturan Konfigurasi"
+
+#. module: ssi_hr
+#: model:ir.ui.menu,name:ssi_hr.menu_human_resource_configuration
+msgid "Configuration"
+msgstr "Konfigurasi"
+
+#. module: ssi_hr
+#: model:ir.model.fields,field_description:ssi_hr.field_res_config_settings__module_ssi_hr_demotion_transition
+msgid "Demotion Transition"
+msgstr "Transisi Demosi"
+
+#. module: ssi_hr
+#: model:res.groups,name:ssi_hr.hr_departement_group
+msgid "Department"
+msgstr "Departemen"
+
+#. module: ssi_hr
+#: model:ir.ui.menu,name:ssi_hr.hr_department_menu
+msgid "Departments"
+msgstr "Departemen"
+
+#. module: ssi_hr
+#: model:ir.model.fields,field_description:ssi_hr.field_res_config_settings__module_ssi_hr_dicipline
+msgid "Dicipline"
+msgstr "Disiplin"
+
+#. module: ssi_hr
+#: model_terms:ir.ui.view,arch_db:ssi_hr.hr_settings_view_form
+msgid "Discard"
+msgstr "Abaikan"
+
+#. module: ssi_hr
+#: model:ir.model.fields,field_description:ssi_hr.field_hr_employee__display_name
+#: model:ir.model.fields,field_description:ssi_hr.field_res_company__display_name
+#: model:ir.model.fields,field_description:ssi_hr.field_res_config_settings__display_name
+msgid "Display Name"
+msgstr "Nama Tampilan"
+
+#. module: ssi_hr
+#: model:ir.model,name:ssi_hr.model_hr_employee
+#: model:ir.ui.menu,name:ssi_hr.menu_employee_configuration
+#: model:res.groups,name:ssi_hr.hr_employee_group
+msgid "Employee"
+msgstr "Karyawan"
+
+#. module: ssi_hr
+#: model:res.groups,name:ssi_hr.hr_employee_category_group
+msgid "Employee Tags"
+msgstr "Tag Karyawan"
+
+#. module: ssi_hr
+#: model:ir.ui.menu,name:ssi_hr.hr_employee_menu
+msgid "Employees"
+msgstr "Karyawan"
+
+#. module: ssi_hr
+#: model:ir.model.fields,field_description:ssi_hr.field_res_config_settings__module_ssi_hr_expense_account
+msgid "Expense Account"
+msgstr "Akun Beban"
+
+#. module: ssi_hr
+#: model_terms:ir.ui.view,arch_db:ssi_hr.res_config_settings_view_form
+msgid "Feature"
+msgstr "Fitur"
+
+#. module: ssi_hr
+#: model:ir.model.fields,field_description:ssi_hr.field_res_config_settings__module_ssi_hr_holiday
+msgid "Holiday"
+msgstr "Hari Libur"
+
+#. module: ssi_hr
+#: model:ir.ui.menu,name:ssi_hr.hr_settings_menu
+#: model:ir.ui.menu,name:ssi_hr.menu_root_human_resource
+#: model_terms:ir.ui.view,arch_db:ssi_hr.hr_settings_view_form
+msgid "Human Resource"
+msgstr "Sumber Daya Manusia"
+
+#. module: ssi_hr
+#: model:ir.module.category,name:ssi_hr.human_resource_configurator_module_category
+msgid "Human Resource - Configurator"
+msgstr "Sumber Daya Manusia - Konfigurator"
+
+#. module: ssi_hr
+#: model:ir.module.category,name:ssi_hr.human_resource_data_module_category
+msgid "Human Resource - Data Ownership"
+msgstr "Sumber Daya Manusia - Kepemilikan Data"
+
+#. module: ssi_hr
+#: model:ir.module.category,name:ssi_hr.human_resource_reporting_module_category
+msgid "Human Resource - Reporting"
+msgstr "Sumber Daya Manusia - Pelaporan"
+
+#. module: ssi_hr
+#: model:ir.module.category,name:ssi_hr.human_resource_module_category
+msgid "Human Resource - Workflow"
+msgstr "Sumber Daya Manusia - Alur Kerja"
+
+#. module: ssi_hr
+#: model:ir.actions.act_window,name:ssi_hr.hr_settings_action
+msgid "Human Resource Settings"
+msgstr "Pengaturan Sumber Daya Manusia"
+
+#. module: ssi_hr
+#: model_terms:ir.ui.view,arch_db:ssi_hr.res_config_settings_view_form
+msgid "Human Resources"
+msgstr "Sumber Daya Manusia"
+
+#. module: ssi_hr
+#: model:ir.model.fields,field_description:ssi_hr.field_hr_employee__id
+#: model:ir.model.fields,field_description:ssi_hr.field_res_company__id
+#: model:ir.model.fields,field_description:ssi_hr.field_res_config_settings__id
+msgid "ID"
+msgstr "ID"
+
+#. module: ssi_hr
+#: model:ir.model.fields,help:ssi_hr.field_hr_employee__initials_manual
+msgid "If checked, initials will not auto-update from name."
+msgstr "Jika dicentang, inisial tidak akan diperbarui otomatis dari nama."
+
+#. module: ssi_hr
+#: model:ir.model.fields,field_description:ssi_hr.field_hr_employee__initials
+msgid "Initials"
+msgstr "Inisial"
+
+#. module: ssi_hr
+#: model:ir.model.fields,field_description:ssi_hr.field_hr_employee__initials_manual
+msgid "Initials Manually Set"
+msgstr "Inisial Diatur Manual"
+
+#. module: ssi_hr
+#: model_terms:ir.ui.view,arch_db:ssi_hr.res_config_settings_view_form
+msgid "Integration"
+msgstr "Integrasi"
+
+#. module: ssi_hr
+#: model:ir.ui.menu,name:ssi_hr.hr_inventory_menu
+msgid "Inventory"
+msgstr "Inventaris"
+
+#. module: ssi_hr
+#: model:res.groups,name:ssi_hr.hr_job_group
+msgid "Job Position"
+msgstr "Jabatan"
+
+#. module: ssi_hr
+#: model:ir.ui.menu,name:ssi_hr.hr_job_menu
+msgid "Job Positions"
+msgstr "Jabatan"
+
+#. module: ssi_hr
+#: model:ir.model.fields,field_description:ssi_hr.field_res_config_settings__module_ssi_hr_join_transition
+msgid "Join Transition"
+msgstr "Transisi Bergabung"
+
+#. module: ssi_hr
+#: model:ir.model.fields,field_description:ssi_hr.field_hr_employee____last_update
+#: model:ir.model.fields,field_description:ssi_hr.field_res_company____last_update
+#: model:ir.model.fields,field_description:ssi_hr.field_res_config_settings____last_update
+msgid "Last Modified on"
+msgstr "Terakhir Diubah pada"
+
+#. module: ssi_hr
+#: model_terms:ir.ui.view,arch_db:ssi_hr.res_config_settings_view_form
+msgid "Manage attendance"
+msgstr "Kelola absensi"
+
+#. module: ssi_hr
+#: model_terms:ir.ui.view,arch_db:ssi_hr.res_config_settings_view_form
+msgid "Manage award"
+msgstr "Kelola pemberian"
+
+#. module: ssi_hr
+#: model_terms:ir.ui.view,arch_db:ssi_hr.res_config_settings_view_form
+msgid "Manage cash advance"
+msgstr "Kelola uang muka"
+
+#. module: ssi_hr
+#: model_terms:ir.ui.view,arch_db:ssi_hr.res_config_settings_view_form
+msgid "Manage demotion transition"
+msgstr "Kelola transisi demosi"
+
+#. module: ssi_hr
+#: model_terms:ir.ui.view,arch_db:ssi_hr.res_config_settings_view_form
+msgid "Manage dicipline"
+msgstr "Kelola disiplin"
+
+#. module: ssi_hr
+#: model_terms:ir.ui.view,arch_db:ssi_hr.res_config_settings_view_form
+msgid "Manage expense account"
+msgstr "Kelola akun beban"
+
+#. module: ssi_hr
+#: model_terms:ir.ui.view,arch_db:ssi_hr.res_config_settings_view_form
+msgid "Manage holiday"
+msgstr "Kelola hari libur"
+
+#. module: ssi_hr
+#: model_terms:ir.ui.view,arch_db:ssi_hr.res_config_settings_view_form
+msgid "Manage join transition"
+msgstr "Kelola transisi bergabung"
+
+#. module: ssi_hr
+#: model_terms:ir.ui.view,arch_db:ssi_hr.res_config_settings_view_form
+msgid "Manage mutation transition"
+msgstr "Kelola transisi mutasi"
+
+#. module: ssi_hr
+#: model_terms:ir.ui.view,arch_db:ssi_hr.res_config_settings_view_form
+msgid "Manage new assignment transition"
+msgstr "Kelola transisi penugasan baru"
+
+#. module: ssi_hr
+#: model_terms:ir.ui.view,arch_db:ssi_hr.res_config_settings_view_form
+msgid "Manage overtime"
+msgstr "Kelola lembur"
+
+#. module: ssi_hr
+#: model_terms:ir.ui.view,arch_db:ssi_hr.res_config_settings_view_form
+msgid "Manage payslip"
+msgstr "Kelola slip gaji"
+
+#. module: ssi_hr
+#: model_terms:ir.ui.view,arch_db:ssi_hr.res_config_settings_view_form
+msgid "Manage payslip batch"
+msgstr "Kelola batch slip gaji"
+
+#. module: ssi_hr
+#: model_terms:ir.ui.view,arch_db:ssi_hr.res_config_settings_view_form
+msgid "Manage promotion transition"
+msgstr "Kelola transisi promosi"
+
+#. module: ssi_hr
+#: model_terms:ir.ui.view,arch_db:ssi_hr.res_config_settings_view_form
+msgid "Manage reimbursement"
+msgstr "Kelola penggantian biaya"
+
+#. module: ssi_hr
+#: model_terms:ir.ui.view,arch_db:ssi_hr.res_config_settings_view_form
+msgid "Manage termination transition"
+msgstr "Kelola transisi pemberhentian"
+
+#. module: ssi_hr
+#: model_terms:ir.ui.view,arch_db:ssi_hr.res_config_settings_view_form
+msgid "Manage worklog"
+msgstr "Kelola log kerja"
+
+#. module: ssi_hr
+#: model:ir.model.fields,field_description:ssi_hr.field_res_config_settings__module_ssi_hr_mutation_transition
+msgid "Mutation Transition"
+msgstr "Transisi Mutasi"
+
+#. module: ssi_hr
+#: model:ir.model.fields,field_description:ssi_hr.field_res_config_settings__module_ssi_hr_new_assignment_transition
+msgid "New Assignment Transition"
+msgstr "Transisi Penugasan Baru"
+
+#. module: ssi_hr
+#: model_terms:ir.ui.view,arch_db:ssi_hr.hr_settings_view_form
+msgid "No Record Found"
+msgstr "Tidak Ada Data Ditemukan"
+
+#. module: ssi_hr
+#: model:ir.ui.menu,name:ssi_hr.menu_organization_configuration
+msgid "Organization"
+msgstr "Organisasi"
+
+#. module: ssi_hr
+#: model:ir.model.fields,field_description:ssi_hr.field_res_config_settings__module_ssi_hr_overtime
+msgid "Overtime"
+msgstr "Lembur"
+
+#. module: ssi_hr
+#: model:ir.model.fields,field_description:ssi_hr.field_res_config_settings__module_ssi_hr_payroll
+msgid "Payslip"
+msgstr "Slip Gaji"
+
+#. module: ssi_hr
+#: model:ir.model.fields,field_description:ssi_hr.field_res_config_settings__module_ssi_hr_payroll_batch
+msgid "Payslip Batch"
+msgstr "Batch Slip Gaji"
+
+#. module: ssi_hr
+#: model:ir.model.fields,field_description:ssi_hr.field_res_config_settings__module_ssi_hr_promotion_transition
+msgid "Promotion Transition"
+msgstr "Transisi Promosi"
+
+#. module: ssi_hr
+#: model:ir.model.fields,field_description:ssi_hr.field_res_config_settings__module_ssi_hr_reimbursement
+msgid "Reimbursement"
+msgstr "Penggantian Biaya"
+
+#. module: ssi_hr
+#: model:ir.ui.menu,name:ssi_hr.menu_human_resource_report
+msgid "Report"
+msgstr "Laporan"
+
+#. module: ssi_hr
+#: model_terms:ir.ui.view,arch_db:ssi_hr.hr_settings_view_form
+msgid "Save"
+msgstr "Simpan"
+
+#. module: ssi_hr
+#: model_terms:ir.ui.view,arch_db:ssi_hr.hr_settings_view_form
+msgid "Search..."
+msgstr "Cari ..."
+
+#. module: ssi_hr
+#: model:ir.actions.act_window,name:ssi_hr.res_config_settings_action
+#: model:ir.ui.menu,name:ssi_hr.res_config_settings_menu
+#: model_terms:ir.ui.view,arch_db:ssi_hr.hr_settings_view_form
+msgid "Settings"
+msgstr "Pengaturan"
+
+#. module: ssi_hr
+#: model:res.groups,name:ssi_hr.original_employee_group
+msgid "Show original employee top menu"
+msgstr "Tampilkan menu utama karyawan asli"
+
+#. module: ssi_hr
+#: model:ir.ui.menu,name:ssi_hr.hr_employee_catgeory_menu
+msgid "Tags"
+msgstr "Tag"
+
+#. module: ssi_hr
+#: model:ir.model.fields,field_description:ssi_hr.field_res_config_settings__module_ssi_hr_termination_transition
+msgid "Termination Transition"
+msgstr "Transisi Pemberhentian"
+
+#. module: ssi_hr
+#: model:ir.model.fields,field_description:ssi_hr.field_res_config_settings__module_ssi_work_log_mixin
+msgid "Worklog"
+msgstr "Log Kerja"
