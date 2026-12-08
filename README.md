@@ -18,7 +18,7 @@ Available addons
 ----------------
 addon | version | maintainers | summary
 --- | --- | --- | ---
-[ssi_hr](ssi_hr/) | 14.0.3.3.2 |  | Human Resource
+[ssi_hr](ssi_hr/) | 14.0.3.3.3 |  | Human Resource
 [ssi_hr_employee_experience_from_work_address](ssi_hr_employee_experience_from_work_address/) | 14.0.1.3.1 |  | Employee Experience From Home Address
 [ssi_hr_employee_identification_from_work_address](ssi_hr_employee_identification_from_work_address/) | 14.0.1.1.1 |  | Employee Identification Number From Home Address
 [ssi_hr_employee_language_from_work_address](ssi_hr_employee_language_from_work_address/) | 14.0.1.2.1 |  | Employee Language From Home Address
