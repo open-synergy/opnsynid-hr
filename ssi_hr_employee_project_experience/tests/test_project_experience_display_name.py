@@ -88,3 +88,47 @@ class TestProjectExperienceDisplayName(YamlTransactionCase):
         return value of ``name_search``.
         """
         self.assertNotIn(self.experience.id, self._search_ids("Xylophonic Nowhere 325"))
+
+    def _delegated_ids(self, name, operator):
+        """Return the ids of a search left to the standard implementation.
+
+        The standard implementation cannot filter on a name for a model
+        without ``_rec_name`` and logs a warning saying so. The warning is
+        captured so it stays out of the CI log check.
+
+        :param name: Text to search for.
+        :param operator: Search operator.
+        :return: Ids of the matching records.
+        :rtype: list
+        """
+        model = self.env["hr.employee_project_experience"]
+        with self.assertLogs("odoo.models", level="WARNING") as logs:
+            result = model.name_search(
+                name,
+                args=[("id", "=", self.experience.id)],
+                operator=operator,
+            )
+        self.assertIn("no _rec_name defined", logs.output[0])
+        return [res[0] for res in result]
+
+    def test_name_search_negative_operator(self):
+        """Leave a negative search to the standard implementation.
+
+        The row stays although its project name contains the text, because
+        the three-name domain is not applied.
+
+        Pure Python because of ``P1`` (``L-01``): ``action: call`` drops the
+        return value of ``name_search``.
+        """
+        self.assertEqual(
+            self._delegated_ids("Zephyrine", "not ilike"),
+            [self.experience.id],
+        )
+
+    def test_name_search_empty_name(self):
+        """Keep the extra domain when the searched name is empty.
+
+        Pure Python because of ``P1`` (``L-01``): ``action: call`` drops the
+        return value of ``name_search``.
+        """
+        self.assertEqual(self._delegated_ids("", "ilike"), [self.experience.id])
