@@ -82,13 +82,15 @@ class AddEmployeeChild(models.TransientModel):
         self.ensure_one()
         parent = self.employee_id.address_home_id
         if not parent:
-            error_message = _(
-                """
+            error_message = (
+                _(
+                    """
 Context: Add employee child
 Database ID: %s
 Problem: Employee has no home address
 Solution: Fill the Home Address of the employee, then add the child again
 """
+                )
                 % (self.employee_id.id,)
             )
             raise UserError(error_message)
