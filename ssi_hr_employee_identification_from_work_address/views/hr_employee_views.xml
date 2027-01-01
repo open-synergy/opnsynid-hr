@@ -12,7 +12,6 @@
                         name="id_numbers"
                         colspan="4"
                         nolabel="1"
-                        widget="one2many_list"
                         context="{'default_partner_id': address_home_id}"
                     />
                 </page>
